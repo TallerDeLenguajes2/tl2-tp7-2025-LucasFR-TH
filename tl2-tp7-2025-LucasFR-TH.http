@@ -1,0 +1,6 @@
+@tl2_tp7_2025_LucasFR_TH_HostAddress = http://localhost:5092
+
+GET {{tl2_tp7_2025_LucasFR_TH_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
