@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
-using espacioProductos;
+using repositorioProducto;
 
 namespace TP7WebAPI.Controllers
 {
@@ -8,6 +8,18 @@ namespace TP7WebAPI.Controllers
 
     public class ProductoController : ControllerBase
     {
-        
+        private ProductoRepository _productoRepository;
+
+        public ProductoController()
+        {
+            _productoRepository = new ProductoRepository();
+        }
+
+        [HttpGet("productos")]
+        public IActionResult GetAll()
+        {
+            var productos = _productoRepository.GetAll();
+            return Ok(productos);
+        }
     }
 }

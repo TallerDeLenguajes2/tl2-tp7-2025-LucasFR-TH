@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tl2-tp7-2025-LucasFR-TH")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0dfa472df6cb0ca1c7d2ce66717a745431598217")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6deb0bfa83f95244e7980e0aca746fc2aa2ab4f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("tl2-tp7-2025-LucasFR-TH")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tl2-tp7-2025-LucasFR-TH")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
