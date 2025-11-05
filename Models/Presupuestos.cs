@@ -1,6 +1,7 @@
 namespace espacioPresupuestos;
 
 using espacioPresupuestoDetalle;
+using System.Collections.Generic;
 using System;
 
 public class Presupuesto
@@ -13,19 +14,35 @@ public class Presupuesto
     // METODOS
     public float MontoPresupuesto()
     {
-        float monto = 0;
+        float monto = 0f;
+        if (detalle == null) return monto;
+        foreach (var d in detalle)
+        {
+            if (d == null) continue;
+            if (d.producto != null)
+            {
+                monto += d.producto.precio * d.cantidad;
+            }
+        }
         return monto;
     }
 
     public float MontoPresupuestoConIVA()
     {
-        float monto = 0;
-        return monto;
+        // IVA 21%
+        float monto = MontoPresupuesto();
+        return monto * 1.21f;
     }
 
     public int CantidadProductos()
     {
         int cantidad = 0;
+        if (detalle == null) return cantidad;
+        foreach (var d in detalle)
+        {
+            if (d == null) continue;
+            cantidad += d.cantidad;
+        }
         return cantidad;
     }
 }
